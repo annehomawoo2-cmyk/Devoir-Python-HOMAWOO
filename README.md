@@ -57,11 +57,11 @@ Les données de votre bibliothèque sont stockées localement dans le fichier `l
 
 ---
 
-## 🎓 Informations Devoir (À compléter)
+## 🎓 Informations Devoir 
 
-* **Étudiant** : *Votre Nom & Prénom*
-* **Classe / Groupe** : *Votre promotion*
-* **Enseignant** : *Nom de l'enseignant*
+* **Étudiant** : HOMAWOO Anne-Marie
+* **Classe** : SICC2 
+* **Enseignant** : Mme SOGNON
 * **Date** : Mai 2026
 
 ---
